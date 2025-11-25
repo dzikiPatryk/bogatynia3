@@ -4,7 +4,7 @@ services:
 
   api:
     build:
-      context: ./Api
+      context: ./api
       dockerfile: Dockerfile
     container_name: dotnet-api-demo
     ports:
@@ -28,3 +28,6 @@ db:
   volumes:
     - dbdata:/var/lib/postgresql/data
   restart: unless-stopped      
+
+volumes:
+  dbdata:
